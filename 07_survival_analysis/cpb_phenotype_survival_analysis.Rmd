@@ -50,6 +50,8 @@ survival %>%
 
 These data are presented in Table 1e of the final ms.
 
+### ----------------------- END OF PHASE 1 ----------------------- ###
+
 ## PHASE 2: SURVIVAL ANALYSIS
 In this phase of the analysis, we assess differences in survival (i.e., whether an individual larva survived from the assay date to emergence) between treatments and background exposure statuses across generations, accounting for variation in lineages as a random effect in a general linear mixed-effect model framework. We assess two distinct modes of potential phenotypic effects: 1) assessing inheritance of phenotypic "memory" of stress by comparing phenotypic variation (i.e., development metrics) in beetles with a background (F0 exposure) of insecticide vs. those with a background of the water control and without subsequent exposure in successive generations; and 2) assessing inheritance of a phenotypic "response" to stress by comparing phenotypic variation (i.e., development metrics) in beetles treated in each generation with insecticide or a water control and which had a background (F0 exposure) of either insecticide or the water control. 
 
@@ -331,3 +333,7 @@ f0_plot + f1_plot + f2_plot + f3_plot + plot_layout(nrow = 1, ncol = 4)
 
 dev.off()
 ```
+
+### ----------------------- END OF PHASE 2 ----------------------- ###
+
+### ----------------------- END OF ANALYSIS 7 ----------------------- ###

@@ -382,7 +382,7 @@ dev.off()
 
 This figure is presented as Supplementary Figure 2 in the final ms.
 
-### ------------------- END OF PHASE 1: DATA SUMMARY STATISTICS ------------------- ### 
+### ------------------- END OF PHASE 1 ------------------- ### 
 
 ## PHASE 2: FECUNDITY ANALYSIS
 In this phase of the analysis, we assess differences in fecundity (i.e., average number of eggs laid per day) background exposure statuses across generations, accounting for variation in lineages as a random effect in a general linear mixed-effect model framework. 
@@ -1287,4 +1287,6 @@ dev.off()
 
 These data are presented in Figure 3 of the final ms.
 
-### ------------------- END OF PHASE 2: FECUNDITY ANALYSIS------------------- ### 
+### ------------------- END OF PHASE 2 ------------------- ### 
+
+### ------------------- END OF ANALYSIS 3 ----------------------- ###

@@ -203,4 +203,6 @@ ggplot(ld_probit, aes(x = log_dosage, y = survival_status)) +
 dev.off()
 ```
 
-### ------------------- END OF PHASE 1: DETERMINATION OF SUB-LETHAL (LD<sub>25</sub>) INSECTICIDE DOSAGE ------------------- ### 
+### ------------------- END OF PHASE 1 ------------------- ### 
+
+### ------------------- END OF ANALYSIS 1 ----------------------- ###
