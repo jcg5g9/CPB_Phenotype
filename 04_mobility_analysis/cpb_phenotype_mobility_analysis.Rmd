@@ -266,7 +266,7 @@ gofstat(list(unif,
 
 The data in the majority of groups were best fit to a Gamma distribution, but the results were inconsistent across all groups, where some were best fit by a uniform distribution (e.g., F2_C_N, F2_E_N, F2_E_R, and F3_E_N). The best fitting distribution to the global dataset across groups is the Gamma distribution. We opted to assume a Gamma distribution in all general linear model analyses given the majority and since we would not expect a uniform or exponential distribution for these data.
 
-These data are presented as Table XXX in the final ms.
+These data are presented as Table S3 in the final ms.
 
 #### 2b: Plot empirical data distribution; run the Rmd chunk below.
 
@@ -299,7 +299,7 @@ ggplot(mobility, aes(x = total_distance)) +
 dev.off()
 ```
 
-This figure is presented as Figure XXX in the final ms.
+This figure is presented as Figure S4 in the final ms.
 
 ### STEP 4: Assess phenotypic effects of insecticide stress in total distance walked.
 
@@ -664,7 +664,7 @@ f0_plot + f1_plot + f2_plot + f3_plot + plot_layout(nrow = 1, ncol = 4)
 dev.off()
 ```
 
-This figure is presented as Figure XXX in the final ms.
+This figure is presented as Figure 3a in the final ms.
 
 #### 5b: Plot means and standard errors for total distance walked; run the Rmd chunk below.
 
@@ -845,7 +845,7 @@ f0_plot + f1_plot + f2_plot + f3_plot + plot_layout(nrow = 1, ncol = 4)
 dev.off()
 ```
 
-This figure is presented as Figure XXX in the final ms.
+This figure is presented as Figure 3a in the final ms.
 
 ### ------------------- END OF PHASE 2 ------------------- ### 
 

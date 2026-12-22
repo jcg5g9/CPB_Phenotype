@@ -608,7 +608,7 @@ gofstat(list(unif,
 
 The data in all groups were best fit to a negative binomial distribution. The best fitting distribution to the global dataset across groups is also the negative binomial distribution. We opted to assume a negative binomial distribution in all general linear model analyses given the majority.
 
-These data are presented in Supplementary Table 3 in the final ms.
+These data are presented in Table S3 in the final ms.
 
 ##### 2b.2. Plot empirical data distribution; run the Rmd chunk below.
 
@@ -641,7 +641,7 @@ ggplot(fecundity, aes(x = number_eggs)) +
 dev.off()
 ```
 
-This figure is presented as Supplementary Figure 3 in the final ms.
+This figure is presented as Figure S2 in the final ms.
 
 #### 2c: Run general linear mixed effect autocorrelation model for each generation; run the Rmd chunk below.
 
@@ -947,7 +947,7 @@ f0_daily_plot +
 dev.off()
 ```
 
-These data are presented in Figure 3 of the final ms.
+These data are presented in Figure 3a of the final ms.
 
 ### STEP 3: Analyze differences in total (lifetime) fecundity between control and exposed beetles in each generation.
 In this step of the analyze, we assess holistic differences in total "lifetime" fecundity (i.e., the sum of all eggs laid across days since oviposition) between control and exposed beetles in each generation.
@@ -1034,7 +1034,7 @@ ggplot(fecundity, aes(x = total_number_eggs)) +
 dev.off()
 ```
 
-This figure is presented as Supplementary Figure 1 in the final ms.
+This figure is presented as Figure S1 in the final ms.
 
 #### 3c: Run general linear mixed effect model for each generation; run the Rmd chunk below.
 In this step, we run linear mixed effect models to assess the effect of background treatment on total fecundity, with lineage as a random effect.
@@ -1285,7 +1285,7 @@ f0_total_plot +
 dev.off()
 ```
 
-These data are presented in Figure 3 of the final ms.
+These data are presented in Figure 3a of the final ms.
 
 ### ------------------- END OF PHASE 2 ------------------- ### 
 
