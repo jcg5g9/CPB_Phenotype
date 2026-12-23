@@ -153,7 +153,7 @@ ggplot(pupa_mass, aes(x = pupa_mass)) +
 dev.off()
 ```
 
-This figure is presented as Figure XXX in the final ms.
+This figure is presented as Figure S6c in the final ms.
 
 #### 1c: Run two-factor linear mixed effect interaction models assuming a normal distribution to test the relative effects of background and treatment of insecticide stress on pupa mass; run the Rmd chunk below.
 In this step, we run linear mixed effect interaction models with raw pupa mass as a response, interacting fixed effects of background and treatment, and lineage as a random effect. We assume an underlying normal distribution for the data (see Step 1b above).
@@ -424,10 +424,16 @@ f3_plot <- ggplot(f3, aes(x = treatment, y = mean, group = background, color = b
 # plot all pupa mass figures together
 jpeg("figures/pupa_mass_means.jpeg", width = 20000, height = 4000, res = 1000)
 
-f0_plot + f1_plot +  f2_plot + f3_plot + plot_layout(nrow = 1, ncol = 4)
+f0_plot + 
+  f1_plot +  
+  f2_plot + 
+  f3_plot + 
+  plot_layout(nrow = 1, ncol = 4)
 
 dev.off()
 ```
+
+This figure is presented in Figure 3c in the final ms. 
 
 ### STEP 2: Analyze pupa time data.
 
@@ -655,7 +661,7 @@ gofstat(list(unif,
 
 The data in the majority of groups were best fit to a uniform distribution. The best fitting distribution to the global data set across groups is the log-normal distribution. We opted to assume a log-normal distribution in all general linear model analyses given that it is biologically unlikely that the distribution of time to pupation follows a uniform distribution.
 
-These data are presented as Table XXX in the final ms.
+These data are presented as Table S3 in the final ms.
 
 #### 2c: Plot empirical data distribution; run the Rmd chunk below.
 
@@ -688,7 +694,7 @@ ggplot(pupa_time, aes(x = pupa_time)) +
 dev.off()
 ```
 
-This figure is presented as Figure XXX in the final ms.
+This figure is presented as Figure 3a in the final ms.
 
 #### 2d: Run two-factor general linear mixed effect interaction models assuming a log-normal distribution to test the relative effects of background and treatment of insecticide stress on pupa time; run the Rmd chunk below.
 In this step, we run general linear mixed effect interaction models with raw time to pupation as a response, interacting fixed effects of background and treatment, and lineage as a random effect. We assume an underlying log-normal distribution for the data (see Step 2b above).
@@ -963,10 +969,16 @@ f3_plot <- ggplot(f3, aes(x = treatment, y = mean, group = background, color = b
 # plot all pupa time figures together
 jpeg("figures/pupa_time_means.jpeg", width = 20000, height = 4000, res = 1000)
 
-f0_plot + f1_plot + f2_plot + f3_plot + plot_layout(nrow = 1, ncol = 4)
+f0_plot + 
+  f1_plot + 
+  f2_plot + 
+  f3_plot + 
+  plot_layout(nrow = 1, ncol = 4)
 
 dev.off()
 ```
+
+This figure is presented in Figure 3c in the final ms.
 
 ### STEP 3: Analyze pupa duration data.
 
@@ -1192,7 +1204,7 @@ gofstat(list(unif,
 
 The data in the majority of groups were fit to a uniform distribution. Some groups were best fit with the normal distribution (i.e., F1_E_N and F1_E_R) or the log-normal distribution (i.e., F1_C_N and F1_C_R). However, the best fitting distribution to the global dataset across groups was normal. We therefore opted to assume a normal distribution in all linear model analyses given that it is biologically unlikely that pupal duration follows a uniform distribution.
 
-These data are presented in Table XXX in the final ms.
+These data are presented in Table S3 in the final ms.
 
 #### 3c: Plot empirical data distribution; run the Rmd chunk below.
 
@@ -1225,7 +1237,7 @@ ggplot(pupa_duration, aes(x = pupa_duration)) +
 dev.off()
 ```
 
-This figure is presented as Figure XXX in the final ms.
+This figure is presented as Figure S6a in the final ms.
 
 #### 3d: Run two-factor linear mixed effect interaction models assuming a normal distribution to test the relative effects of background and treatment of insecticide stress on pupa duration; run the Rmd chunk below.
 In this step, we run general linear mixed effect interaction models with raw duration of pupation as a response, interacting fixed effects of background and treatment, and lineage as a random effect. We assume an underlying normal distribution for the data (see Step 3b above).
@@ -1496,12 +1508,16 @@ f3_plot <- ggplot(f3, aes(x = treatment, y = mean, group = background, color = b
 # plot all pupa duration figures together
 jpeg("figures/pupa_duration_means.jpeg", width = 20000, height = 4000, res = 1000)
 
-f0_plot + f1_plot + f2_plot + f3_plot + plot_layout(nrow = 1, ncol = 4)
+f0_plot + 
+  f1_plot + 
+  f2_plot + 
+  f3_plot + 
+  plot_layout(nrow = 1, ncol = 4)
 
 dev.off()
 ```
 
-This figure is presented as Figure XXX in the final ms.
+This figure is presented in Figure 3c in the final ms.
 
 ### ----------------------- END OF PHASE 2 ----------------------- ###
 
